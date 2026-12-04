@@ -1,0 +1,36 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.json
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+*.ipynb_checkpoints/
+
+# Data / models
+*.csv
+*.xlsx
+*.parquet
+*.pt
+*.pth
+*.h5
+*.onnx
+*.bin
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
